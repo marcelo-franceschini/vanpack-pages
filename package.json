@@ -35,18 +35,18 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@types/three": "^0.187.0",
     "ajv": "^8.20.0",
     "axe-core": "^4.14.1",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0",
-    "html-validate": "^11.21.1",
-    "playwright-core": "^1.65.1",
-    "prettier": "^3.10.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "html-validate": "^11.30.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
     "svgo": "^4.1.0",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.8",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
     "yaml": "^2.9.1"
   }
 }
